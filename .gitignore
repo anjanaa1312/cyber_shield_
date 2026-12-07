@@ -1,0 +1,16 @@
+# secrets
+.env
+
+# python
+venv/
+__pycache__/
+*.pyc
+
+# runtime data
+logs/*.log
+cowrie_logs/
+reports/*
+!reports/.gitkeep
+.cowrie_parser_state.json
+ml/model.joblib
+ml/vectorizer.joblib
